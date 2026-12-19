@@ -1,97 +1,64 @@
-<div align="center">
-  <img src="./assets/system-boot.svg" width="100%" alt="Interface de inicialização do perfil de Gabriel Amaral" />
-</div>
+# Gabriel Amaral
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=900&amp;color=36D1C4&amp;background=070B0D00&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=780&amp;height=45&amp;lines=Full+Stack+Developer;Aplica%C3%A7%C3%B5es+web%2C+APIs+e+automa%C3%A7%C3%B5es;Software+robusto%2C+acess%C3%ADvel+e+perform%C3%A1tico" alt="Typing animation com as áreas de atuação de Gabriel Amaral" />
-  </a>
-</div>
+**Desenvolvedor Full Stack** · São Paulo, Brasil
 
-<div align="center">
-  <a href="https://gabrielamaral.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTF%C3%93LIO-0d1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=36d1c4" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/gabrielamaral22/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&amp;logo=linkedin&amp;logoColor=36d1c4" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gabrielvieira2205@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=36d1c4" alt="E-mail" />
-  </a>
-</div>
+[Portfólio](https://gabrielamaral.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gabrielamaral22/) · [E-mail](mailto:gabrielvieira2205@gmail.com)
 
-<br />
+<img src="./assets/profile-banner.svg" width="100%" alt="" />
 
-## Sobre mim
-
-Sou **Gabriel Amaral**, Desenvolvedor Full Stack em São Paulo. Transformo operações complexas em software simples de usar, do entendimento do problema ao deploy.
-
-Atuo com interfaces, APIs, bancos de dados, integrações e automações. Minha experiência inclui plataformas para eventos, sistemas white-label, operação offline, controle de acesso e produtos com inteligência artificial aplicada a problemas reais.
-
-- Desenvolvedor Full Stack na **INAC Sistemas**
-- Formação em **Análise e Desenvolvimento de Sistemas pela UNIP**
-- Foco em arquitetura, qualidade de código, acessibilidade, segurança e desempenho
-
-> Tecnologia boa desaparece no uso e deixa o trabalho melhor do que encontrou.
-
-## Tech stack
-
-<div align="center">
-  <p><strong>Stack principal</strong></p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,postgres&amp;theme=dark" alt="TypeScript, React, Next.js, Node.js, Tailwind CSS e PostgreSQL" />
-</div>
-
-<br />
-
-<div align="center">
-  <p><strong>Ecossistema e outras experiências</strong></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,nuxtjs,angular,nestjs,mysql,mongodb,python,go,php,laravel&amp;theme=dark&amp;perline=13" alt="HTML, CSS, JavaScript, Vue, Nuxt, Angular, NestJS, MySQL, MongoDB, Python, Go, PHP e Laravel" />
-</div>
-
-## Ferramentas
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,prisma,supabase,vite,vitest,githubactions,vscode&amp;theme=dark" alt="Docker, Git, Prisma, Supabase, Vite, Vitest, GitHub Actions e Visual Studio Code" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/Playwright-0d1117?style=flat-square&amp;logo=playwright&amp;logoColor=36d1c4" alt="Playwright" />
-  <img src="https://img.shields.io/badge/OpenAI_API-0d1117?style=flat-square&amp;logo=openai&amp;logoColor=36d1c4" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Electron-0d1117?style=flat-square&amp;logo=electron&amp;logoColor=36d1c4" alt="Electron" />
-  <img src="https://img.shields.io/badge/Make-0d1117?style=flat-square&amp;logo=make&amp;logoColor=36d1c4" alt="Make" />
-  <img src="https://img.shields.io/badge/GrapesJS-0d1117?style=flat-square&amp;logo=javascript&amp;logoColor=36d1c4" alt="GrapesJS" />
-</div>
+Transformo operações complexas em software simples de usar, do entendimento do problema ao deploy. Atuo com interfaces, APIs, bancos de dados, integrações e automações.
 
 ## Projetos em destaque
 
-<a href="https://github.com/Gaabriel22/atlasia">
-  <img width="100%" src="./assets/project-atlasia.svg" alt="Card do projeto Atlasia" />
-</a>
+### Atlasia
 
-<div align="right"><a href="https://atlasia-world.vercel.app/">Abrir aplicação</a></div>
+Atlas digital bilíngue com busca, filtros e perfis de 250 países.
 
-<a href="https://github.com/Gaabriel22/faro-energia-landing">
-  <img width="100%" src="./assets/project-faro.svg" alt="Card do projeto Faro Energia" />
-</a>
+[Repositório do Atlasia](https://github.com/Gaabriel22/atlasia) · [Abrir Atlasia](https://atlasia-world.vercel.app/)<br />
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Playwright`
 
-<div align="right"><a href="https://faro-energia.vercel.app/">Abrir aplicação</a></div>
+### Faro Energia
 
-<a href="https://github.com/Gaabriel22/nestjs-hexagonal-boilerplate">
-  <img width="100%" src="./assets/project-boilerplate.svg" alt="Card do NestJS Hexagonal Boilerplate" />
-</a>
+Landing page de um projeto fictício de energia solar, com simulador, formulário e foco em conversão, SEO e segurança.
+
+[Repositório do Faro Energia](https://github.com/Gaabriel22/faro-energia-landing) · [Abrir Faro Energia](https://faro-energia.vercel.app/)<br />
+`Next.js` · `React` · `TypeScript` · `Zod` · `Lighthouse CI`
+
+### NestJS Hexagonal Boilerplate
+
+Backend modular com autenticação, multi-tenancy, auditoria e observabilidade.
+
+[Repositório do NestJS Hexagonal Boilerplate](https://github.com/Gaabriel22/nestjs-hexagonal-boilerplate)<br />
+`NestJS` · `Fastify` · `Prisma` · `PostgreSQL` · `Docker`
+
+## Sobre mim
+
+Sou desenvolvedor Full Stack na **INAC Sistemas** e formado em **Análise e Desenvolvimento de Sistemas pela UNIP**. Minha experiência inclui plataformas para eventos, sistemas white-label, operação offline, controle de acesso e produtos que aplicam IA a problemas reais.
+
+Trabalho com foco em arquitetura, qualidade de código, acessibilidade, segurança e desempenho.
+
+> Tecnologia boa desaparece no uso e deixa o trabalho melhor do que encontrou.
+
+## Tecnologias e ferramentas
+
+**Stack principal**<br />
+TypeScript, React, Next.js, Node.js, Tailwind CSS e PostgreSQL.
+
+**Outras experiências**<br />
+HTML, CSS, JavaScript, Vue, Nuxt, Angular, NestJS, MySQL, MongoDB, Python, Go, PHP e Laravel.
+
+**Ferramentas**<br />
+Docker, Git, Prisma, Supabase, Vite, Vitest, GitHub Actions, Visual Studio Code, Playwright, OpenAI API, Electron, Make e GrapesJS.
 
 ## Objetivos atuais
 
-```console
-gabriel@dev:~$ cat current-focus.txt
+- Construir produtos web robustos e úteis.
+- Aprofundar meus conhecimentos em arquitetura de backend com NestJS e Go.
+- Aplicar IA e automação a problemas reais.
+- Publicar projetos com testes, acessibilidade e desempenho.
 
-[01] Construir produtos web robustos e úteis
-[02] Aprofundar arquitetura backend com NestJS e Go
-[03] Aplicar IA e automação a problemas reais
-[04] Publicar projetos com testes, acessibilidade e performance
-
-gabriel@dev:~$ _
-```
-
-## GitHub analytics
+<details>
+<summary>Estatísticas e contribuições no GitHub</summary>
 
 <div align="center">
   <img width="49%" src="https://ghstats.dev/api/card?username=Gaabriel22&amp;bg=080c0f&amp;text=b8c5c8&amp;title_color=36d1c4&amp;icon_color=36d1c4&amp;border_color=183b3b&amp;size=compact&amp;compact_count=6" alt="Estatísticas do GitHub de Gabriel Amaral" />
@@ -110,13 +77,13 @@ gabriel@dev:~$ _
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gaabriel22&amp;bg_color=080c0f&amp;color=b8c5c8&amp;line=36d1c4&amp;point=d7f7f4&amp;area=true&amp;area_color=183b3b&amp;hide_border=true&amp;radius=12" alt="Gráfico de atividade recente de Gabriel Amaral" />
 </div>
 
-## GitHub trophies
+### Troféus
 
 <div align="center">
   <img width="98%" src="https://trophy.ryglcloud.net/?username=Gaabriel22&amp;theme=darkhub&amp;no-bg=true&amp;no-frame=true&amp;column=4&amp;margin-w=10&amp;margin-h=10" alt="Troféus do GitHub de Gabriel Amaral" />
 </div>
 
-## Contribution snake
+### Animação das contribuições
 
 <div align="center">
   <picture>
@@ -126,20 +93,8 @@ gabriel@dev:~$ _
   </picture>
 </div>
 
+</details>
+
 ## Contato
 
-<div align="center">
-  <p>Tem um produto web para construir ou um processo manual pedindo automação?</p>
-  <a href="https://gabrielamaral.vercel.app/">
-    <img src="https://img.shields.io/badge/Ver_portf%C3%B3lio-36d1c4?style=for-the-badge&amp;logo=vercel&amp;logoColor=080c0f" alt="Ver portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/gabrielamaral22/">
-    <img src="https://img.shields.io/badge/Conversar_no_LinkedIn-0d1117?style=for-the-badge&amp;logo=linkedin&amp;logoColor=36d1c4" alt="Conversar no LinkedIn" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/system-footer.svg" width="100%" alt="Rodapé do perfil de Gabriel Amaral" />
-</div>
+Tem um produto web para construir ou um processo manual para automatizar? [Converse comigo no LinkedIn](https://www.linkedin.com/in/gabrielamaral22/) ou [envie um e-mail](mailto:gabrielvieira2205@gmail.com).
