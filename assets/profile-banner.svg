@@ -1,52 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="520" viewBox="0 0 1320 520">
   <defs>
-    <clipPath id="banner-frame">
-      <rect width="1120" height="286" rx="22"/>
-    </clipPath>
-    <linearGradient id="indigo-field" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#171545"/>
-      <stop offset="1" stop-color="#302477"/>
+    <clipPath id="cover"><rect width="1320" height="520" rx="20"/></clipPath>
+    <pattern id="print-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b6beff" opacity=".28"/>
+    </pattern>
+    <linearGradient id="cover-ink" x1="0" y1="0" x2="1320" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#303ad7"/>
+      <stop offset="1" stop-color="#19218a"/>
     </linearGradient>
-    <linearGradient id="lavender-ribbon" x1="140" y1="-40" x2="890" y2="310" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6956E8"/>
-      <stop offset=".47" stop-color="#C1B6FF"/>
-      <stop offset="1" stop-color="#7964F6"/>
+    <linearGradient id="yellow-face" x1="784" y1="126" x2="1100" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fcffa0"/>
+      <stop offset="1" stop-color="#def454"/>
     </linearGradient>
-    <linearGradient id="ribbon-fold" x1="475" y1="55" x2="659" y2="275" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4833CD"/>
-      <stop offset="1" stop-color="#231965"/>
-    </linearGradient>
-    <radialGradient id="amber-sphere" cx=".28" cy=".24" r=".8">
-      <stop stop-color="#FFE7AC"/>
-      <stop offset=".53" stop-color="#FFC376"/>
-      <stop offset="1" stop-color="#F48C5D"/>
-    </radialGradient>
+    <path id="module-top" d="M772 187 968 74 1167 188 1077 241 967 178 860 240Z"/>
+    <path id="module-front" d="M772 187 860 240 967 178 967 230 860 292 772 240Z"/>
+    <path id="module-side" d="M967 178 1077 241 1167 188 1167 241 1077 293 967 230Z"/>
   </defs>
-
-  <g clip-path="url(#banner-frame)">
-    <rect width="1120" height="286" fill="url(#indigo-field)"/>
-
-    <g fill="none" stroke="#B4A6FF" stroke-opacity=".24" stroke-width="1.3">
-      <path d="M-40 151C101 235 222 224 334 131S548-74 716-29"/>
-      <path d="M-40 171C101 255 222 244 334 151S548-54 716-9"/>
-      <path d="M-40 191C101 275 222 264 334 171S548-34 716 11"/>
-      <path d="M640 300C826 287 870 67 1168 94"/>
-      <path d="M654 319C844 306 890 87 1168 114"/>
-      <path d="M670 338C864 325 909 107 1168 134"/>
+  <g clip-path="url(#cover)">
+    <rect width="1320" height="520" fill="url(#cover-ink)"/>
+    <rect x="723" width="597" height="453" fill="url(#print-dots)"/>
+    <g fill="none" stroke="#c0c6ff" stroke-opacity=".32">
+      <path d="M-105 481 820 0M-20 505 925 0M170 520 1150 0M498 520 1320 72M710 520 1320 180"/>
+      <path d="M710 57h542M710 394h542M746 26v398M1217 26v398" stroke-dasharray="3 8"/>
+      <circle cx="980" cy="224" r="165"/>
+      <circle cx="980" cy="224" r="202" stroke-dasharray="2 9"/>
     </g>
 
-    <path fill="url(#ribbon-fold)" d="M425 107C515 18 559 41 625 103L750 228L672 304L538 168C503 134 478 125 425 154Z"/>
-    <path fill="url(#lavender-ribbon)" d="M-64 275C35 335 162 331 262 263L510 71C552 40 587 45 625 103C569 96 544 130 503 161L326 297C181 413 36 423-64 355Z"/>
-    <path fill="url(#lavender-ribbon)" d="M636 267C706 281 722 247 767 211L983 35C1042-13 1107-25 1175-7L1175 73C1128 57 1082 72 1032 111L822 282C746 345 689 340 636 267Z"/>
-
-    <g fill="none" stroke="#F1E9FF" stroke-opacity=".42" stroke-width="1.3">
-      <path d="M-24 299C91 362 194 330 289 259L502 95C540 65 575 54 599 77"/>
-      <path d="M674 288C733 310 769 273 814 235L1002 83C1059 37 1109 21 1161 37"/>
+    <g stroke="#15164f" stroke-width="2" stroke-linejoin="round">
+      <g transform="translate(0 102)">
+        <use href="#module-top" fill="#8b99ff"/>
+        <use href="#module-front" fill="#5369f3"/>
+        <use href="#module-side" fill="#2738b5"/>
+      </g>
+      <g transform="translate(0 51)">
+        <use href="#module-top" fill="#efe8ff"/>
+        <use href="#module-front" fill="#c5b6f0"/>
+        <use href="#module-side" fill="#8e7fcd"/>
+      </g>
+      <use href="#module-top" fill="url(#yellow-face)"/>
+      <use href="#module-front" fill="#bad037"/>
+      <use href="#module-side" fill="#839a2a"/>
+      <path d="m940 124 28-16 128 73-28 16Z" fill="#efff8f"/>
     </g>
 
-    <circle cx="817" cy="91" r="42" fill="url(#amber-sphere)"/>
-    <circle cx="817" cy="91" r="57" fill="none" stroke="#FFD9A1" stroke-opacity=".35"/>
-    <circle cx="935" cy="195" r="3" fill="#D6CCFF"/>
-    <circle cx="181" cy="79" r="3" fill="#D6CCFF"/>
+    <path d="M1191 107h38m-19-19v38M737 350h24m-12-12v24" fill="none" stroke="#edff78" stroke-width="2"/>
+    <circle cx="1167" cy="367" r="7" fill="#edff78"/>
+    <circle cx="761" cy="103" r="4" fill="#edff78"/>
+
+    <g fill="#fbf8ec" font-family="'Arial Black', Arial, sans-serif" font-weight="900" font-size="137" letter-spacing="-7">
+      <text x="63" y="182">Gabriel</text>
+      <text x="63" y="313">Amaral</text>
+    </g>
+    <rect x="559" y="286" width="30" height="28" rx="2" fill="#edff78"/>
+    <path d="M68 351h538" stroke="#a9b0ff" stroke-width="1"/>
+    <text x="69" y="403" fill="#faf7ea" font-family="Arial, sans-serif" font-size="36" font-weight="700">Full Stack Developer</text>
+
+    <rect y="452" width="1320" height="68" fill="#edff78"/>
+    <g fill="#171a57" font-family="Arial, sans-serif" font-size="23" font-weight="700">
+      <text x="67" y="495">São Paulo, Brazil</text>
+      <text x="1254" y="495" text-anchor="end">Web applications · APIs · automation</text>
+    </g>
   </g>
 </svg>
