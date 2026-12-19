@@ -60,21 +60,10 @@ Docker, Git, Prisma, Supabase, Vite, Vitest, GitHub Actions, Visual Studio Code,
 <details>
 <summary>Estatísticas e contribuições no GitHub</summary>
 
-<div align="center">
-  <img width="49%" src="https://ghstats.dev/api/card?username=Gaabriel22&amp;bg=080c0f&amp;text=b8c5c8&amp;title_color=36d1c4&amp;icon_color=36d1c4&amp;border_color=183b3b&amp;size=compact&amp;compact_count=6" alt="Estatísticas do GitHub de Gabriel Amaral" />
-  <img width="49%" src="https://ghstats.dev/api/langs?username=Gaabriel22&amp;bg=080c0f&amp;text=b8c5c8&amp;title_color=36d1c4&amp;border_color=183b3b&amp;layout=stacked&amp;max_langs=8" alt="Linguagens mais utilizadas por Gabriel Amaral" />
-</div>
-
-<br />
+[Ver atividade e contribuições no GitHub](https://github.com/Gaabriel22?tab=overview#contribution-graph)
 
 <div align="center">
   <img width="98%" src="https://streak-stats.demolab.com?user=Gaabriel22&amp;locale=pt_BR&amp;background=080C0F&amp;border=183B3B&amp;stroke=183B3B&amp;ring=36D1C4&amp;fire=36D1C4&amp;currStreakNum=D7F7F4&amp;sideNums=B8C5C8&amp;currStreakLabel=36D1C4&amp;sideLabels=B8C5C8&amp;dates=718184&amp;border_radius=12" alt="Sequência de contribuições de Gabriel Amaral" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gaabriel22&amp;bg_color=080c0f&amp;color=b8c5c8&amp;line=36d1c4&amp;point=d7f7f4&amp;area=true&amp;area_color=183b3b&amp;hide_border=true&amp;radius=12" alt="Gráfico de atividade recente de Gabriel Amaral" />
 </div>
 
 ### Troféus
