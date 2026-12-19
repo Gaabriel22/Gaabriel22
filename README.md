@@ -1,4 +1,4 @@
-<h1><img src="./assets/profile-banner.svg" width="100%" alt="Gabriel Amaral, Full Stack Developer in São Paulo, Brazil" /></h1>
+<h1><img src="./assets/profile-cover.svg" width="100%" alt="Gabriel Amaral, Full Stack Developer in São Paulo, Brazil" /></h1>
 
 [**Portfolio**](https://gabrielamaral.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/gabrielamaral22/) · [**Email**](mailto:gabrielvieira2205@gmail.com)
 
