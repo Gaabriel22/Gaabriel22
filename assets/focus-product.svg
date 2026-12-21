@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="164" viewBox="0 0 600 164" role="img" aria-labelledby="title description">
+  <title id="title">Product development</title>
+  <desc id="description">A browser interface diagram.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="600" y1="0" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101728"/><stop offset="1" stop-color="#111e38"/>
+    </linearGradient>
+    <pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#576ca2" opacity=".22"/>
+    </pattern>
+  <linearGradient id="panel-sweep" x1="0%" x2="100%"><stop offset="0" stop-color="#d8e6ff" stop-opacity="0"/><stop offset=".5" stop-color="#d8e6ff" stop-opacity=".7"/><stop offset="1" stop-color="#d8e6ff" stop-opacity="0"/></linearGradient><clipPath id="panel-clip"><rect x="248" y="60" width="170" height="23" rx="3"/></clipPath></defs>
+  <rect width="600" height="164" rx="8" fill="url(#surface)"/>
+  <rect width="600" height="164" rx="8" fill="url(#dot)"/>
+  <path d="M18 36V18H36M564 18H582V36M18 128V146H36M564 146H582V128" fill="none" stroke="#324167"/>
+  <g fill="none" stroke-linejoin="round">
+    <rect x="168" y="27" width="264" height="110" rx="7" fill="#111b33" stroke="#719ae6" stroke-width="1.8"/>
+    <path d="M168 49H432" stroke="#719ae6" stroke-width="1.5"/>
+    <g fill="#93b5f5"><circle cx="182" cy="38" r="2.5"/><circle cx="192" cy="38" r="2.5"/><circle cx="202" cy="38" r="2.5"/></g>
+    <rect x="181" y="60" width="55" height="61" rx="2" fill="#1c2846" stroke="#3b4f83"/>
+    <rect x="248" y="60" width="170" height="23" rx="3" fill="#2a4588" stroke="#81a6ec"/>
+    <rect x="248" y="92" width="79" height="29" rx="3" fill="#243153" stroke="#566ba0"/>
+    <rect x="339" y="92" width="79" height="29" rx="3" fill="#243153" stroke="#566ba0"/>
+    <path d="M191 74H225M191 85H218M191 96H225M191 107H214" stroke="#8396c8" stroke-width="2"/>
+    <path d="M261 103H310M261 112H289M352 103H401M352 112H380" stroke="#8396c8" stroke-width="1.5"/>
+    <path d="M120 82H168M432 82H480" stroke="#486dcb" stroke-width="2"/>
+    <circle cx="120" cy="82" r="4" fill="#82a8ef"/><circle cx="480" cy="82" r="4" fill="#82a8ef"/>
+    </g>
+  <g id="motion"><g clip-path="url(#panel-clip)"><rect x="200" y="60" width="48" height="23" fill="url(#panel-sweep)" class="product-sweep motion-only"/></g><path d="M191 74h34" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.00s"/><path d="M191 85h27" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.16s"/><path d="M191 96h34" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.32s"/><path d="M191 107h23" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.48s"/><path d="M261 103h49" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.64s"/><path d="M261 112h28" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.80s"/><path d="M352 103h49" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:0.96s"/><path d="M352 112h28" stroke="#d8e6ff" stroke-width="2" stroke-linecap="round" class="row-glow motion-only" style="--delay:1.12s"/></g><rect x=".5" y=".5" width="599" height="163" rx="7.5" fill="none" stroke="#2c3752"/>
+
+<style>
+    .motion-only { opacity: 0; }
+    .signal {
+      stroke-dasharray: 16 var(--length);
+      stroke-dashoffset: calc(var(--length) + 16px);
+      animation: signal-stream var(--duration, 3.2s) cubic-bezier(.36,0,.22,1) var(--delay, 0s) infinite;
+    }
+    .ring {
+      transform-box: view-box;
+      animation: node-ring 4s ease-out var(--delay,0s) infinite;
+    }
+    @keyframes signal-stream {
+      0%, 14% { stroke-dashoffset: 16; opacity: 0; }
+      20% { opacity: .95; }
+      65% { stroke-dashoffset: calc(-1 * var(--length)); opacity: .95; }
+      80%, 100% { stroke-dashoffset: calc(-1 * var(--length) - 16px); opacity: 0; }
+    }
+    @keyframes node-ring {
+      0%, 12% { transform: scale(.7); opacity: 0; }
+      16% { opacity: .9; }
+      52%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .motion-only { opacity: 0 !important; }
+    }
+@keyframes product-sweep {0%,10%{opacity:0;transform:translateX(0)}25%{opacity:.9}70%{opacity:.9;transform:translateX(220px)}80%,100%{opacity:0;transform:translateX(225px)}} .product-sweep {animation:product-sweep 4s ease infinite} @keyframes row-glow{0%,10%,75%,100%{opacity:0}30%,43%{opacity:.9}} .row-glow{animation:row-glow 4s ease var(--delay) infinite}</style></svg>
+

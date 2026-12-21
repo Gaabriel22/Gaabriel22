@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="164" viewBox="0 0 600 164" role="img" aria-labelledby="title description">
+  <title id="title">Software architecture</title>
+  <desc id="description">A diagram of modules with explicit boundaries and connections.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="600" y1="0" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101728"/><stop offset="1" stop-color="#111e38"/>
+    </linearGradient>
+    <pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#576ca2" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="164" rx="8" fill="url(#surface)"/>
+  <rect width="600" height="164" rx="8" fill="url(#dot)"/>
+  <path d="M18 36V18H36M564 18H582V36M18 128V146H36M564 146H582V128" fill="none" stroke="#324167"/>
+  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <rect x="102" y="35" width="396" height="94" rx="6" stroke="#2e3e66" stroke-dasharray="5 5"/>
+    <path d="M228 82H266M334 82H372" stroke="#78a1ed" stroke-width="2.4"/>
+    <path d="M257 76L266 82L257 88M363 76L372 82L363 88" stroke="#78a1ed" stroke-width="2.4"/>
+    <g fill="#141f3a" stroke="#6385da" stroke-width="1.6">
+      <rect x="138" y="57" width="90" height="50" rx="5"/>
+      <rect x="266" y="49" width="68" height="66" rx="5"/>
+      <rect x="372" y="57" width="90" height="50" rx="5"/>
+    </g>
+    <g stroke="#a9c3f3" stroke-width="2">
+      <path d="M152 72H185M152 83H213M152 94H197"/>
+      <path d="M287 82L296 91L313 73"/>
+      <path d="M386 72H447M386 83H422M386 94H440"/>
+    </g>
+    </g>
+  <g id="motion"><polyline points="228,82 266,82" fill="none" stroke="#b9d3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:38.0px;--delay:-0.4s;--duration:2.8s"/><polyline points="334,82 372,82" fill="none" stroke="#b9d3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:38.0px;--delay:-1.2s;--duration:2.8s"/><circle cx="300" cy="82" r="12" fill="none" stroke="#b9d3ff" stroke-width="1.7" class="ring motion-only" style="--delay:-0.85s;transform-origin:300px 82px"/><path d="M287 82L296 91L313 73" stroke="#d8e6ff" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" class="verify motion-only"/></g><rect x=".5" y=".5" width="599" height="163" rx="7.5" fill="none" stroke="#2c3752"/>
+
+<style>
+    .motion-only { opacity: 0; }
+    .signal {
+      stroke-dasharray: 16 var(--length);
+      stroke-dashoffset: calc(var(--length) + 16px);
+      animation: signal-stream var(--duration, 3.2s) cubic-bezier(.36,0,.22,1) var(--delay, 0s) infinite;
+    }
+    .ring {
+      transform-box: view-box;
+      animation: node-ring 4s ease-out var(--delay,0s) infinite;
+    }
+    @keyframes signal-stream {
+      0%, 14% { stroke-dashoffset: 16; opacity: 0; }
+      20% { opacity: .95; }
+      65% { stroke-dashoffset: calc(-1 * var(--length)); opacity: .95; }
+      80%, 100% { stroke-dashoffset: calc(-1 * var(--length) - 16px); opacity: 0; }
+    }
+    @keyframes node-ring {
+      0%, 12% { transform: scale(.7); opacity: 0; }
+      16% { opacity: .9; }
+      52%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .motion-only { opacity: 0 !important; }
+    }
+@keyframes verify {0%, 15%, 75%,100% {opacity:0;} 34%,52% {opacity:1;}} .verify {animation:verify 2.8s ease infinite;}</style></svg>
+
