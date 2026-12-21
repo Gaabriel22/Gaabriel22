@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="164" viewBox="0 0 600 164" role="img" aria-labelledby="title description">
+  <title id="title">Integration and automation</title>
+  <desc id="description">Multiple systems connected through a central automation component.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="600" y1="0" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101728"/><stop offset="1" stop-color="#111e38"/>
+    </linearGradient>
+    <pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#576ca2" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="164" rx="8" fill="url(#surface)"/>
+  <rect width="600" height="164" rx="8" fill="url(#dot)"/>
+  <path d="M18 36V18H36M564 18H582V36M18 128V146H36M564 146H582V128" fill="none" stroke="#324167"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#4c6bb8" stroke-width="2">
+      <path d="M150 44H215V82H257M150 120H215V82"/>
+      <path d="M343 82H385V44H450M385 82V120H450"/>
+    </g>
+    <g fill="#101c3a" stroke="#6e98e7" stroke-width="1.7">
+      <rect x="108" y="26" width="42" height="36" rx="4"/><rect x="108" y="102" width="42" height="36" rx="4"/>
+      <rect x="450" y="26" width="42" height="36" rx="4"/><rect x="450" y="102" width="42" height="36" rx="4"/>
+      <rect x="257" y="51" width="86" height="62" rx="7"/>
+    </g>
+    <path d="M129 37V51M122 44H136M129 113V127M122 120H136M471 37V51M464 44H478M471 113V127M464 120H478" stroke="#9abbf9" stroke-width="2"/>
+    <path d="M292 65L279 84H299L290 100L320 78H300L309 65Z" fill="#9abbf9" stroke="none"/>
+    <circle cx="215" cy="82" r="4" fill="#b6cefb"/><circle cx="385" cy="82" r="4" fill="#b6cefb"/>
+    </g>
+  <g id="motion"><polyline points="150,44 215,44 215,82 257,82" fill="none" stroke="#b9d3ff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:145.0px;--delay:-0.3s;--duration:3.2s"/><polyline points="150,120 215,120 215,82 257,82" fill="none" stroke="#b9d3ff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:145.0px;--delay:-0.8699999999999999s;--duration:3.2s"/><polyline points="343,82 385,82 385,44 450,44" fill="none" stroke="#b9d3ff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:145.0px;--delay:-1.44s;--duration:3.2s"/><polyline points="343,82 385,82 385,120 450,120" fill="none" stroke="#b9d3ff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" class="signal motion-only" style="--length:145.0px;--delay:-2.01s;--duration:3.2s"/><circle cx="215" cy="82" r="5" fill="none" stroke="#b9d3ff" stroke-width="1.7" class="ring motion-only" style="--delay:-1s;transform-origin:215px 82px"/><circle cx="385" cy="82" r="5" fill="none" stroke="#b9d3ff" stroke-width="1.7" class="ring motion-only" style="--delay:-2.5s;transform-origin:385px 82px"/><path d="M292 65L279 84H299L290 100L320 78H300L309 65Z" fill="#d8e6ff" class="lightning motion-only"/></g><rect x=".5" y=".5" width="599" height="163" rx="7.5" fill="none" stroke="#2c3752"/>
+
+<style>
+    .motion-only { opacity: 0; }
+    .signal {
+      stroke-dasharray: 16 var(--length);
+      stroke-dashoffset: calc(var(--length) + 16px);
+      animation: signal-stream var(--duration, 3.2s) cubic-bezier(.36,0,.22,1) var(--delay, 0s) infinite;
+    }
+    .ring {
+      transform-box: view-box;
+      animation: node-ring 4s ease-out var(--delay,0s) infinite;
+    }
+    @keyframes signal-stream {
+      0%, 14% { stroke-dashoffset: 16; opacity: 0; }
+      20% { opacity: .95; }
+      65% { stroke-dashoffset: calc(-1 * var(--length)); opacity: .95; }
+      80%, 100% { stroke-dashoffset: calc(-1 * var(--length) - 16px); opacity: 0; }
+    }
+    @keyframes node-ring {
+      0%, 12% { transform: scale(.7); opacity: 0; }
+      16% { opacity: .9; }
+      52%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .motion-only { opacity: 0 !important; }
+    }
+@keyframes lightning {0%,20%,70%,100%{opacity:0}37%,44%{opacity:1}}.lightning{animation:lightning 3.2s ease infinite}</style></svg>
+
